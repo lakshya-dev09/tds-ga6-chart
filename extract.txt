@@ -1,0 +1,10 @@
+Extraction steps (reproducible agent instructions)
+
+1. Open the GA6 page, question "The chart without a CSV", and click "Open your chart".
+2. Read the Assignment ID printed under the title.
+3. The chart page exposes the exact whole-dollar value for each date only when a point is
+   hovered/clicked or a date button (D01..D12) is selected; the value is rendered as a small image
+   next to "Dxx · USD" (the plotted points/axis are approximate and must not be used).
+4. For each date button D01..D12 in order: click it, zoom into the value box, read the integer.
+   Cross-check: hovering the D04 point shows the same value as the D04 button.
+5. Write report.json as {"assignment": <ID>, "values": {"D01": int, ..., "D12": int}}.
