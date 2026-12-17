@@ -2,9 +2,10 @@ Extraction steps (reproducible agent instructions)
 
 1. Open the GA6 page, question "The chart without a CSV", and click "Open your chart".
 2. Read the Assignment ID printed under the title.
-3. The chart page exposes the exact whole-dollar value for each date only when a point is
-   hovered/clicked or a date button (D01..D12) is selected; the value is rendered as a small image
-   next to "Dxx · USD" (the plotted points/axis are approximate and must not be used).
-4. For each date button D01..D12 in order: click it, zoom into the value box, read the integer.
-   Cross-check: hovering the D04 point shows the same value as the D04 button.
+3. The chart is split into weeks (a "Week" dropdown: Week 1 = D01..D06, Week 2 = D07..D12).
+   The exact whole-dollar value for a date is shown only after clicking its bar or its date
+   button; it is rendered as a small image next to "Dxx · USD". Bar heights/axis are approximate
+   and must not be used.
+4. For each week in the dropdown, click every date button in order, zoom into the value box and
+   read the integer. Record all dates from both weeks.
 5. Write report.json as {"assignment": <ID>, "values": {"D01": int, ..., "D12": int}}.
